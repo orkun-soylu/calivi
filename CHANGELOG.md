@@ -9,6 +9,11 @@ Read this file before upgrading.
 
 ## [Unreleased]
 
+### Security
+
+- pypdf 6.21.4 → 7.2.0: a crafted PDF's CMap entries can no longer make the parser use
+  excessive memory. Reachable through the document upload.
+
 ## [0.8.1] — 2026-11-19
 
 A dependency update for a published fix; no other change.
